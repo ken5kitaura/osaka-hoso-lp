@@ -41,7 +41,7 @@
 
 | 日付 | 内容 |
 |---|---|
-| 1945年10月1日 | 丸一商会 として創業　創業社長 加藤源太郎（雄己） |
+| 1945年10月1日 | 丸一商会 として創業　創業社長 加藤源太郎（雄巳） |
 | 1948年12月17日 | 丸一興産株式會社 として法人成り |
 | 1979年 | 社長（二代目） 加藤勝弘 |
 | 2003年 | 社長（三代目） 加藤昌孝 |
@@ -86,7 +86,7 @@ Below is a short biography of our founder, Gentaro Kato, who built the steel fir
 | src | alt (JP) |
 |---|---|
 | `assets/story-steel.jpg` | 積み上げられた鋼材（H形鋼） |
-| `assets/founder.jpg` | 丸一興産 創業者 加藤源太郎（通名・雄己） |
+| `assets/founder.jpg` | 丸一興産 創業者 加藤源太郎（通名・雄巳） |
 | `assets/osaka-1916-web.jpg` | 大正期の大阪・千日前の街並みと市電（1916年） |
 | `assets/story-510.jpg` | 丸一興産 鉄鋼倉庫の内部。鋼材とクレーン |
 | `assets/story-steel-stack.jpg` | 積み上げられた鋼材（H形鋼）。鉄商として築いた基盤 |
